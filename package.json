@@ -1,0 +1,10 @@
+{
+  "name": "amanorya-magic",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/index.tsx --bundle --format=iife --global-name=plugin --external:@vendetta/* --outfile=dist/index.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}
