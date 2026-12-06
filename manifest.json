@@ -1,0 +1,14 @@
+{
+  "name": "Amanorya Magic 2026",
+  "description": "Sirun dzyan animacia, tonacar ev amanorya atmosferayov plagin Discord-i hamar",
+  "authors": [
+    {
+      "name": "Eduard",
+      "id": "000000000000000000"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_sparkles"
+  }
+}
